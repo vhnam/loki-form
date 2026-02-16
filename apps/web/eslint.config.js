@@ -1,4 +1,4 @@
-import { nextJsConfig } from "@repo/eslint-config/next-js";
+//  @ts-check
+import { tanstackConfig } from '@tanstack/eslint-config';
 
-/** @type {import("eslint").Linter.Config[]} */
-export default nextJsConfig;
+export default [...tanstackConfig];
